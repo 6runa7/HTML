@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<meta name=電子科>
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+<header class="header">
+	<div class="header__container">
+	<h1 class="header__logo"><a href="index.html">D-PORTAL</a></h1>
+	<input type="checkbox" id="check">
+	<label for="check" class="hamburger">
+	<span></span>
+	</label>
+	<nav class="nav">
+	<ul class="nav__lIst">
+	<li class="nav__item"><a href="index.html">TOP</a></li>
+	<li class="nav__item"><a href="kikisetumei2.html">DESCRIPTION</a></li>
+	<li class="nav__item"><a href="senpai.html">PEPPER</a></li>
+	<li class="nav__item"><a href="https://www.instagram.com/gifu_technical_high_school/">INSTAGRAM</a></li>
+	</ul>
+	</nav>
+	</div>
+	</header>
+		<div class="mojiretu">
+				<div class="setumei">機器説明を聞く</div>
+				<div class="next">次へ</div>
+				<div class="home home"><a href="kikisetumei2.html">機器説明へ戻る</a></div>
+		</div>
+		<div class="gorira">
+	
+			<div id="setu0" class="kikihon">
+				<div class="mini1"><img src="kikisetu/kiki/fg/mini.png"></div>
+			</div>	
+			<div id="setu1" class="kiki">
+				<div class="mini1"><img src="kikisetu/kiki/fg/mini1.png"></div>
+			</div>	
+			<div id="setu2" class="kiki">
+				<div class="mini1"><img src="kikisetu/kiki/fg/mini2.png"></div>
+			</div>	
+			<div id="setu3" class="kiki">
+				<div class="mini1"><img src="kikisetu/kiki/fg/mini3.png"></div>
+			</div>	
+		</div>
+
+		<script>
+			const kikihon = document.getElementsByClassName("kikihon");
+			const setumei = document.getElementsByClassName("setumei");
+			const next = document.getElementsByClassName("next");
+			const kiki = document.getElementsByClassName("kiki");			
+			let i=0;
+
+			setumei[0].addEventListener("click", function(){
+				kikihon[0].style.visibility = "hidden";
+				next[0].style.visibility = "visible";
+				setumei[0].style.visibility = "hidden";
+				kiki[i%3].style.visibility = "visible";
+			},false);
+
+			next[0].addEventListener("click", function(){
+			console.log(i);
+				kiki[i%3].style.visibility = "hidden";
+				i = i+1;
+				kiki[i%3].style.visibility = "visible";		
+			},false);
+		
+		</script>
+
+	</body>
+</html>

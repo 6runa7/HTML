@@ -1,0 +1,145 @@
+<!doctype html> sensei help
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<meta name="電子科">
+		<link rel="stylesheet" href="style.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&display=swap" rel="stylesheet">
+        	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Antique+Soft&display=swap" rel="stylesheet">
+	</head>
+
+	<body>	
+	
+
+
+	<header class="header">
+	<div class="header__container">
+	<h1 class="header__logo"><a href="index.html">D-PORTAL</a></h1>
+	<input type="checkbox" id="check">
+	<label for="check" class="hamburger">
+	<span></span>
+	</label>
+	<nav class="nav">
+	<ul class="nav__lIst">
+	<li class="nav__item"><a href="index.html">TOP</a></li>
+	<li class="nav__item"><a href="kikisetumei2.html">DESCRIPTION</a></li>
+	<li class="nav__item"><a href="senpai.html">PEPPER</a></li>
+	<li class="nav__item"><a href="https://www.instagram.com/gifu_technical_high_school/">INSTAGRAM</a></li>
+	</ul>
+	</nav>
+	</div>
+	</header>
+		
+		<div class ="title-background">
+		<h1 class="title">
+  			<span>D</span>
+  			<span>&nbsp;</span>
+  			<span>P</span>
+  			<span>O</span>
+  			<span>R</span>
+  			<span>T</span>
+  			<span>A</span>
+  			<span>L</span>
+		</h1>	
+		</div>	
+		
+		<div class ="kousyahaikei">
+			<div class ="child4"></div>
+			<div class="chill2">  <div class="omotenashi"> 
+				 <p>WELCOME TO </p> 
+				 <p> THE </p> 
+				 <p>ELECTRONICS PORTAL SITE </p>
+			</div> </div>
+			<div class="chill1"> <div class="kousya"> <img src="images/kousya1.png" alt="校舎"> </div> </div>
+		</div>
+
+		<div class ="kousya-matomari ">
+	
+                  	<div class="yajirushi-left yajirushi-hidden"></div>
+			<div class="yajirushi-right yajirushi-hidden"></div>
+
+		      <div id="parent-jyunnbi" class="room">
+				<div class ="child4"></div>
+    					<div class="child1"> <img src="images/jihoon.png" alt="電子準備室"> </div> 
+    					<div class="child2">
+						<div class="modoru">　✕　</div> 
+						<div class ="child3">電子回路  </div>
+						           <br>～機器～ <br>
+							   <div class="link"><br><a href="osiro.html">・オシロスコープ</a>
+									<br><a href="pw.html">・PW</a><br><a href="pr.html">・PR</a><br><a href="maruchi.html">・マルチメータ</a><br>
+					</div></div>
+				<div class ="child4"></div>
+  			</div>
+ 
+			<div id="parent-sofuto" class="room">
+				<div class ="child4"></div>
+    				<div class="child1"> <img src="images/asahi.png" alt="ソフトウェア"> </div>
+    				<div class="child2">		
+					<div class="modoru">　✕　</div> 
+					<div class ="child3">ソフトウェア</div>
+						<br>～機器～<br>
+							<div class="link"><br><a href="senpai.html">・ペッパーから一言</a></div>
+				</div>
+				<div class ="child4"></div>
+  			</div>
+
+			</div>
+
+			
+
+		<div class ="bottommato"> 
+			<div class="bottom">
+				<p>岐阜工業高校　電子工学科</p>
+				<p>2023年度　卒業生　課題研究</p>
+				<p>〒501-6083 岐阜県羽島郡笠松町常盤町1700</p>
+				<p>TEL　058-387-4141</p>
+			       </div>
+		</div>
+
+		<script>
+			
+			const kousya = document.getElementsByClassName("kousya");
+			const yajirushiLeft = document.getElementsByClassName("yajirushi-left");
+			const yajirushiRight = document.getElementsByClassName("yajirushi-right");
+			const room = document.getElementsByClassName("room");
+			const modoru = document.getElementsByClassName("modoru");
+
+			let i=0;
+
+			kousya[0].addEventListener("click", function(){
+				yajirushiLeft[0].classList.remove("yajirushi-hidden");
+				yajirushiRight[0].classList.remove("yajirushi-hidden");
+				modoru[0].style.visibility = "visible";
+				room[i%2].style.visibility = "visible";
+			},false);
+
+			yajirushiLeft[0].addEventListener("click", function(){
+				room[i%2].style.visibility = "hidden";
+				i = i+1
+				room[i%2].style.visibility = "visible";
+			},false);
+
+			yajirushiRight[0].addEventListener("click", function(){
+				room[i%2].style.visibility = "hidden";
+				i = i+1
+				room[i%2].style.visibility = "visible";
+			},false);
+
+
+			modoru[0].addEventListener("click", function(){
+				yajirushiLeft[0].classList.add("yajirushi-hidden");
+				yajirushiRight[0].classList.add("yajirushi-hidden");
+				modoru[0].style.visibility = "hidden";
+				room[i%2].style.visibility = "hidden";
+			},false);
+			</script>
+
+
+		</script>
+	</body>
+</html>

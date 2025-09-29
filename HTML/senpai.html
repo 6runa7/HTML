@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<meta name=電子科>
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+	
+	<div class="slideshow-container">
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_1.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_2.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_1.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_2.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_3.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_4.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_5.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_6.jpg"> </div>
+		<div id="usa" class="mySlides fade"> <img src="images/sagi/usagi_7.jpg"> </div>
+	</div>
+
+	<header class="header">
+	<div class="header__container">
+	<h1 class="header__logo"><a href="index.html">D-PORTAL</a></h1>
+	<input type="checkbox" id="check">
+	<label for="check" class="hamburger">
+	<span></span>
+	</label>
+	<nav class="nav">
+	<ul class="nav__lIst">
+	<li class="nav__item"><a href="index.html">TOP</a></li>
+	<li class="nav__item"><a href="kikisetumei2.html">DESCRIPTION</a></li>
+	<li class="nav__item"><a href="senpai.html">PEPPER</a></li>
+	<li class="nav__item"><a href="https://www.instagram.com/gifu_technical_high_school/">INSTAGRAM</a></li>
+	</ul>
+	</nav>
+	</div>
+	</header>
+
+
+		<div id ="mato">
+
+			<div class="box">
+				<div class="kotu">
+				<br><br>～実習を進めるコツ・注意点～<br> </div>
+				<div class="kotunaiyou">
+				・大体の先生は、人によって口頭試問の内容を変えない。<br>→1番目に受けにいく生徒は勇者！！！感謝して教えてもらおう！！！<br>
+				・レポートの写真を撮る→口頭試問で役立つ！！！<br> 
+				・授業中先生の言葉のメモを取る→口頭で説明してもらったことについて聞かれることあり。<br> 
+				・キーワードは事前に調べて説明できるようにしよう。<br> 
+				・先生が比較し始めたらねらい目！<br>
+				・レポートに考察課題があったら理解して説明できるようにしておこう！<br>
+				・似たような言葉の違い　例）wifiルーター　と　ルーターの違い　<br><br>
+				☆電子科ポータルサイトの一番下のバットマンをクリック！！！！<br>→定期テストの過去問が出てくるよ！対策しておこう！！☆<br> <br>
+				とにかくできる前提で聞かれます。身構えなくて大丈夫ですが、すらすら答えれると評定が上がるかも...?
+				</div>
+			</div>
+
+						
+			</div>
+		</div>
+
+<script>
+let slideIndex = 0;
+
+showSlides();
+
+function showSlides() {
+
+  const slides = document.getElementsByClassName("mySlides");
+
+  for (let i = 0; i < slides.length; i++) {
+
+    slides[i].style.display = "none";
+
+  }
+
+  slideIndex++;
+
+  slides[slideIndex - 1].style.display = "block";
+
+  setTimeout(showSlides, 300); // 画像の切り替え時間を0.3秒に調整
+
+}
+</script>
+	</body>
+</html>

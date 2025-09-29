@@ -1,0 +1,842 @@
+@charset "UTF-8";sensei
+body {
+	background-color: #fff;
+	margin: 0;
+	padding: 0;
+}　
+
+p{
+	font-size: 40px;
+	display: inline-block;
+	padding: 10px;
+	border: 1px solid #000000; 
+}
+
+.usa img{
+	align-items: center;
+	margin: 0;
+	width: 100%;
+	height: 100vh; 
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	background-color: #fff;
+}
+
+
+.slideshow-container {
+ width: 100%;
+ position: absolute;
+ z-index:20;
+ margin:auto;
+ height:100vh;
+ 
+}
+.mySlides {
+ display: none;
+}
+img {
+ width: 100%;
+ height: auto;
+}
+@keyframes fade {
+ 0%{
+    	z-index: 10;
+  }
+
+  50%{
+    	z-index: 0;
+  }
+
+  100%{ 
+	z-index:-10;
+    	background-color: transparent;
+	color:transparent;
+  }
+}
+.mySlides {
+ animation: fade 0.3s ; /* 画像の切り替え時間を0.3秒に設定 */
+}
+
+
+
+.pepe{
+	position: absolute;
+
+}
+
+
+
+.yajirushi-hidden{
+	visibility:  hidden;
+}
+
+html {
+	font-size: 100%;
+}　
+	
+h1 {
+	color: #ffffff;
+	font-size:2rem;
+	font-family: serif;
+}
+
+.kousya{
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.kousya:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+.kousyahaikei{
+	display: flex;
+	background-color: #fff;
+	height: 100vh;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	background：cover;
+	z-index:-10;
+}
+.chill1{
+	width:50%;
+}
+.chill2{
+	width:50%;
+}
+.chill3{
+	width:30%;
+	background-color: transparent;
+}
+.chill4{
+	width:70%;
+}
+.omotenashi{
+	font-family: 'Zen Antique Soft', serif;
+	font-size: 30px;	
+}
+.font{
+	font-family: 'Zen Antique Soft', serif;
+	font-size: 18px;		
+}
+@media (min-width: 600px) {
+  #pp {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	z-index: 5;
+  }
+}
+.bottommato{
+	text-align: center;
+	font-family: 'Zen Antique Soft', serif;
+	font-size: 18px;
+	background-color: #006c61;
+	width: 100%;			
+}
+.bottom{
+	color:#fff;
+	font-family:"Yu Gothic", "游ゴシック", YuGothic, "游ゴシック体";
+}
+.kousya-matomari{
+
+	background-color: #fafafa;	
+}
+.yajirushi-left {
+ 	display: inline-block;
+ 	width: 18px;
+ 	height: 18px;
+	margin: 0 10px;
+	border-left: 4px solid #808080;
+	border-bottom: 4px solid #808080;
+	transform: rotate(45deg);
+	position: fixed;
+	top: 370px;
+	left: 180px; 
+	z-index: 5;
+}	
+
+.yajirushi-right {
+	display: inline-block;
+	width: 18px;
+	height: 18px;
+	margin: 0 10px;
+	border-top: 4px solid #808080;
+	border-right: 4px solid #808080;
+	transform: rotate(45deg);
+	position: fixed;
+	top: 370px;
+	right: 180px;
+	z-index: 5;
+}
+.modoru{
+	
+}
+
+.link a{
+	text-decoration-color: white;
+	text-decoration-style: wavy;
+}
+a{
+	text-color:white;
+}
+.link a:hover{
+	
+}
+@media (min-width: 600px) {
+  #piko {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 500px;
+	bottom: 500px;
+ 	margin: auto;
+	z-index: 2;
+  }
+}
+.piko{
+	background-color:  #fff;
+	text-align: center;
+	height: 100vh; 
+	z-index:8;
+}
+@media (min-width: 600px) {
+  #piko1 {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	z-index: 2;
+  }
+}
+.pipiko{
+	height:;
+}
+
+.piko1 {     
+	text-align: center;
+	background-color:#e1edfc;
+} 
+.yokota{
+	width: 10%;
+}
+.piko_box1{
+	width:20%;
+	background-color: transparent;
+}
+.oshiro-ikon img {
+        height: auto;
+	width: 100%;
+}
+.piko_box2{
+	width:20%;
+	background-color: transparent;	
+}
+.maruchi-ikon img {
+        height: auto;
+	width: 100%;
+}
+.piko_box3{
+	width:20%;
+	background-color: transparent;	
+}
+.fg-ikon img {
+        height: auto;
+	width: 100%;
+}
+@media (min-width: 600px) {
+  #piko2 {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	z-index: 2;
+  }
+}
+.piko2{
+	text-align: center;
+	background-color:#e1edfc;
+}
+.piko_box4{
+	width:20%;
+	background-color: transparent;	
+}
+.pr-ikon img {
+        height: auto;
+	width: 100%;
+}
+
+.piko_box5{
+	width:20%;
+	background-color: transparent;	
+}
+.pw-ikon img {
+        height: auto;
+	width: 100%;
+}
+
+.piko_box6{
+	width:20%;
+	background-color: transparent;	
+}
+.plc-ikon img {
+        height: auto;
+	width: 100%;
+}
+
+.oshiro-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.oshiro-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+.maruchi-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.maruchi-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+.fg-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.fg-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+.pr-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.pr-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+.pw-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.pw-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+.plc-ikon{
+	background-color: transparent;
+	border-radius: 50%;
+	transition: all 0.4s ease 0s;
+}
+.plc-ikon:hover {
+	cursor: pointer;
+	transform: scale(1.1, 1.1);
+}
+
+
+
+
+#parent-jyunnbi {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	position: fixed;
+	top: 205px;
+	bottom: 205px;
+	margin: auto;
+	z-index: 3;
+	visibility:  hidden;
+ }
+.modoru{
+	visibility:  hidden;
+	z-index:10;
+	text-align: right;
+	color:#000;	
+}
+.child1 {
+ 	width:35%;
+	background-color:#ffffff;
+}
+.child1 img{
+	width: 100%;
+        height: 100%;
+}
+.child2 {
+        width: 35%;
+	background-color:  #fff;
+	text-align: left;		
+}
+.child3 {
+      font-size: 50px;
+	text-align: left;
+	color:#000;	
+}
+.child4{
+	background-color: transparent;
+	width: 15%;
+	z-index:8;
+}
+  #parent-sofuto {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	visibility:  hidden;
+	z-index: 2;
+  }
+
+  #parent-keisoku {
+         display: flex;
+	 text-align: center;
+	 width: 100%;
+	 position: fixed;
+	 top: 205px;
+	 bottom: 205px;
+	 margin: auto;
+	 z-index: 1;
+	visibility:  hidden;
+  }
+
+  #oshiro {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+
+  #maruchi{
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+
+  #fg {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+
+  #pr {
+        display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+
+  #pw {
+	display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+
+  #plc {
+	display: flex;
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+ 	margin: auto;
+	position: fixed;
+	z-index: 2;
+  }
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap');
+
+.title {
+  display: flex;
+  overflow: visible;
+  color: #f00f0;
+  font-family: 'Josefin Sans', sans-serif;
+}
+@keyframes portal {
+    0% {
+        transform: translateY(50px);
+    }
+    100% {
+        transform: translateY(0); 
+    }
+}
+
+.title span:nth-child(1) {
+  animation: portal 0.10s ease-out;
+}
+.title span:nth-child(2) {
+  animation: portal 0.16s ease-out;
+}
+.title span:nth-child(3) {
+  animation: portal 0.24s ease-out;
+}
+.title span:nth-child(4) {
+  animation: portal 0.32s ease-out;
+}
+.title span:nth-child(5) {
+  animation: portal 0.40s ease-out;
+}
+.title span:nth-child(6) {
+  animation: portal 0.48s ease-out;
+}
+.title span:nth-child(7) {
+  animation: portal 0.56s ease-out;
+}
+.title span:nth-child(8) {
+  animation: portal 0.64s ease-out;
+} 
+
+.title-background {
+	display: flex;
+	height: 100vh; 
+	width:100%;
+	justify-content: center;
+	align-items: center;
+	margin: 0;
+	background-color: #fff;
+	position: fixed;
+	top:0;
+	left:0;
+	animation:title-background 2s;
+	z-index:-10;
+	animation-fill-mode:forwards;
+}
+@keyframes title-background{
+  0%{
+    	z-index: 10;
+  }
+
+  50%{
+    	z-index: 0;
+  }
+
+  100%{ 
+	z-index:-10;
+    	background-color: transparent;
+	color:transparent;
+  }
+}
+
+#mato{
+	text-align: center;
+	width: 100%;
+	top: 205px;
+	bottom: 205px;
+	position: fixed;
+	z-index: 6;
+  }
+
+}
+.kotu{
+	text-align: center;
+	z-index:2;
+}
+.kotunaiyou{
+	margin-left:auto;
+	z-index:2;
+}
+.box{
+	font-family: YuGothic,'Yu Gothic', sans-serif;
+}
+
+
+/*機器説明のプログラム*/
+
+.mojiretu{
+	 text-align: right;
+	 width: 95%;
+	 z-index:10;
+	 position: absolute;	
+	 bottom:25px;
+}
+.gorira {
+	 text-align: center;
+	 width: 100%;
+	 z-index:5;	
+	 background-color: #fff;
+	 align-items: center;
+	 height:100vh;
+	 position: absolute;	
+	 top:0;
+}
+.gori img{
+	width:100%;
+}
+.setumei{
+	z-index:2;
+}
+.next{
+	z-index:2;
+	visibility:hidden;
+}
+.modoru{
+	z-index:2;
+}
+.kiki{
+	text-align: center;
+	width: 100%;
+	z-index:5;	
+	align-items: center;
+	height:100vh;
+	position: absolute;	
+	top:0;
+	z-index: 2;
+	visibility: hidden;	
+	transform:translateX(10px);
+	transform:translateY(8px);
+  }
+kiki img{
+	width:100%;
+}
+
+
+
+
+
+.header {
+
+  height: 80px;
+
+  background-color: #006c61;
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  right: 0;
+
+  z-index:10;
+
+}
+
+.header__container {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  height: inherit;
+
+  color: #fff;
+
+  padding: 0 25px;
+
+  margin-right: auto;
+
+  margin-left: auto;
+
+}
+
+.header__logo a {
+
+  text-decoration: none;
+
+  font-size: 30px;
+
+  text-transform: uppercase;
+
+  color: white;
+
+  font-weight: bold;
+
+}
+
+/* ===============================================
+
+ハンバーガーボタンのスタイリング
+
+=============================================== */
+
+input[type="checkbox"] {
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  position: absolute;
+
+}
+
+.hamburger {
+
+  display: block;
+
+  width: 50px;
+
+  height: 80px;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  cursor: pointer;
+
+}
+
+.hamburger span,
+
+.hamburger span::before,
+
+.hamburger span::after {
+
+  position: absolute;
+
+  display: block;
+
+  content: "";
+
+  width: 100%;
+
+  height: 2px;
+
+  background-color: #fff;
+
+  transition: all 0.5s;
+
+}
+
+.hamburger span::before {
+
+  top: -10px;
+
+}
+
+.hamburger span::after {
+
+  bottom: -10px;
+
+}
+
+input[type="checkbox"]:checked + .hamburger span {
+
+  background-color: transparent;
+
+}
+
+input[type="checkbox"]:checked + .hamburger span::before {
+
+  top: 0;
+
+  transform: rotate(45deg);
+
+}
+
+input[type="checkbox"]:checked + .hamburger span::after {
+
+  transform: rotate(-45deg);
+
+  bottom: 0;
+
+}
+
+/* ===============================================
+
+メニューのスタイリング
+
+=============================================== */
+
+.nav {
+
+  position: fixed;
+
+  width: 80%;
+
+  height: 100vh;
+
+  top: 80px;
+
+  right: -120%;
+
+  background-color: #006c61;
+
+  color: #fff;
+
+  padding: 50px 0;
+
+  border-top: 1px solid #fff;
+
+  transition: all 0.5s;
+
+  z-index:10;
+
+}
+
+.nav__item a {
+
+  display: block;
+
+  font-size: 20px;
+
+  padding: 20px 0 20px 50px;
+
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  color: #fff;
+
+  transition: all 0.3s;
+
+}
+
+.nav__item a:hover {
+
+  color: #006c61;
+
+  background-color: #fff;
+
+}
+
+input[type="checkbox"]:checked ~ .nav {
+
+  right: 0;
+
+}
